@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Outfit", system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  :root {
+    --bg-canvas: #090a0d;
+    --bg-surface: #12141a;
+    --bg-surface-elevated: #171a21;
+    --border-hairline: rgba(255, 255, 255, 0.08);
+    --text-primary: #f4f4f6;
+    --text-muted: #9ca3af;
+    --accent-amber: #f59e0b;
+    --accent-amber-bright: #fbbf24;
+  }
+
+  html {
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    font-family: var(--font-sans);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  #printable-cv,
+  #printable-cv * {
+    visibility: visible;
+  }
+  #printable-cv {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    background: #ffffff !important;
+    color: #111827 !important;
+    padding: 24px !important;
+    border: none !important;
+    box-shadow: none !important;
+  }
+  #printable-cv .print-hide {
+    display: none !important;
+  }
+}
