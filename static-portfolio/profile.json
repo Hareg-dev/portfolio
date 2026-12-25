@@ -1,0 +1,117 @@
+{
+  "design": "signal",
+  "name": "Abel Getachew",
+  "role": "AI Engineer & Product Builder",
+  "status": "Open to AI engineering internships",
+  "intro": "I build AI agents, LLM applications, and backend systems with Python, FastAPI, and LangChain.",
+  "contactIntro": "I’m looking for an AI engineering internship where I can contribute to a product and learn from experienced engineers.",
+  "email": "getachewab890@gmail.com",
+  "github": "https://github.com/Hareg-dev",
+  "linkedin": "https://www.linkedin.com/in/abel-getachew-bel/",
+  "twitter": "https://x.com/Haregdev",
+  "photo": "asset:abel.jpeg",
+  "about": "I study software engineering at Bahir Dar University. Over the past three years, I’ve taught myself to build software by working on problems I can see around me.\n\nFor a shopkeeper, that means being able to record a sale when the internet goes down. For a student, it means getting study material that matches a specific learning goal. Those are the kinds of problems I want to keep solving.",
+  "skillGroups": [
+    [
+      "AI & machine learning",
+      "LangChain, AgentScope 2, XGBoost, PyTorch"
+    ],
+    [
+      "Backend",
+      "Python, FastAPI, Django, PostgreSQL, Redis"
+    ],
+    [
+      "Product & tools",
+      "Flutter, Dart, Git, Docker, Jupyter"
+    ]
+  ],
+  "experience": [
+    [
+      "graduation-cap",
+      "Bahir Dar University",
+      "Software engineering student",
+      "I study software engineering and build AI and backend projects alongside my coursework."
+    ],
+    [
+      "cpu",
+      "Ethiopian Artificial Intelligence Institute",
+      "AI Startup Center · Cohort 2",
+      "We’re testing MemarAI with a focus on how university students learn from materials tailored to their study objectives."
+    ],
+    [
+      "store",
+      "FinWise",
+      "National FinTech Acceleration Program",
+      "My team participated with EfoyPOS. Today we work directly with retailers to tailor the system to their checkout and inventory processes."
+    ],
+    [
+      "code-xml",
+      "Hackathons",
+      "Three events",
+      "I’ve worked with teammates to turn ideas into working prototypes and test what we could build in a limited time."
+    ]
+  ],
+  "projects": [
+    {
+      "title": "Procurement Intelligence",
+      "label": "Machine learning",
+      "status": "Exploring pilots",
+      "summary": "We use machine learning to flag supplier risks in purchasing data. We’re exploring pilots with manufacturers and other large businesses.",
+      "body": "Which suppliers need a closer look before an institution places an order? Our team combines supplier, transaction, and contract data to help procurement teams answer that question.\n\nWe trained an XGBoost model to estimate supplier risk and used MLflow to track experiments. We’ve been exploring pilot opportunities with manufacturers and other large businesses to see how the predictions could inform purchasing decisions.",
+      "tools": "Python, XGBoost, MLflow",
+      "url": "https://github.com/Hareg-dev/Procurewise-ai",
+      "style": "blue"
+    },
+    {
+      "title": "MemarAI",
+      "label": "AI agents",
+      "status": "In testing · Cohort 2",
+      "summary": "An AI learning studio that builds study materials around each student’s learning goals. We’re testing it at the Ethiopian Artificial Intelligence Institute’s AI Startup Center.",
+      "body": "MemarAI starts with a learning objective. A student might want to explain why a model overfits, for example. AI agents use that objective to tailor the study material to the concept the student wants to understand.\n\nWe’re testing MemarAI as part of Cohort 2 at the Ethiopian Artificial Intelligence Institute’s AI Startup Center.",
+      "tools": "Python, LangChain, AgentScope 2",
+      "url": "",
+      "style": "violet"
+    },
+    {
+      "title": "EfoyPOS",
+      "label": "Retail software",
+      "status": "In use by customers",
+      "summary": "An offline point-of-sale system we customize and integrate for local retailers and small businesses.",
+      "body": "Retailers use EfoyPOS to record sales, track stock and expenses, and manage customer credit, even when the internet goes down. The app supports English and Amharic.\n\nOur team participated in the national FinWise FinTech Acceleration Program. We now work directly with small businesses and retailers to customize EfoyPOS and integrate it into their daily operations.",
+      "tools": "Dart, Flutter, Android",
+      "url": "https://github.com/Hareg-dev/Efoy",
+      "style": "amber",
+      "service": "https://efoypossystems.netlify.app/"
+    },
+    {
+      "title": "infraNexus",
+      "label": "AI infrastructure",
+      "status": "Public repository",
+      "summary": "An inference system that routes real-time model requests to Python workers.",
+      "body": "The design separates the client connection from the work of running a model. A Rust gateway handles WebSocket traffic and a FastAPI worker runs inference with PyTorch. Redis provides shared storage.",
+      "tools": "Rust, FastAPI, PyTorch, Redis",
+      "url": "https://github.com/Hareg-dev/infraNexus",
+      "style": "teal"
+    },
+    {
+      "title": "LiteLord",
+      "label": "Developer tools",
+      "status": "Public repository",
+      "summary": "A pull request review agent that can write tests and suggest fixes.",
+      "body": "LiteLord takes the context of a code change and uses a LangGraph workflow to generate tests. The design runs those tests in isolated containers and uses the results to propose changes for review.",
+      "tools": "Python, FastAPI, LangGraph, Docker",
+      "url": "https://github.com/Hareg-dev/lightlord",
+      "style": "rose"
+    },
+    {
+      "title": "Solar Flare Prediction",
+      "label": "Machine learning",
+      "status": "Notebook",
+      "summary": "An experiment in predicting solar flare activity from sunspot patterns.",
+      "body": "Can the distribution of sunspots help predict solar flare activity? I explored that question in a Python notebook using decision trees to model the relationship between sunspot data and flares.",
+      "tools": "Python, Jupyter, Decision trees",
+      "url": "https://github.com/Hareg-dev/Solar-Flare-prediction",
+      "style": "red"
+    }
+  ]
+}
